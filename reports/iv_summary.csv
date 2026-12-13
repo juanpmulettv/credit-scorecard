@@ -1,0 +1,13 @@
+variable,IV,n_bins,monotono
+RevolvingUtilizationOfUnsecuredLines,1.1235500428556289,6,True
+NumberOfTimes90DaysLate,0.8470220562254556,5,True
+NumberOfTime30-59DaysPastDueNotWorse,0.688926269603047,6,True
+NumberOfTime60-89DaysPastDueNotWorse,0.5575301944628208,4,True
+age,0.238266410641739,6,True
+NumberOfOpenCreditLinesAndLoans,0.11025676317732946,5,True
+MonthlyIncome,0.06076078863296289,2,True
+mora_codigo_especial,0.04067566950465455,2,True
+NumberRealEstateLoansOrLines,0.040329695088641905,2,True
+NumberOfDependents,0.032454158039685294,6,True
+DebtRatio,0.01895687445054372,2,True
+income_missing,0.009043192907551819,2,True
