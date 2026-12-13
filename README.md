@@ -1,5 +1,7 @@
 # Scorecard de riesgo crediticio
 
+**[Probar la app en línea](https://credit-scorecard-gmnbjzeftbhggekcxdqtdk.streamlit.app/)**
+
 Modelo de calificación de clientes de un banco construido **de principio a fin**: limpieza de datos, binning con WoE/IV, regresión logística, evaluación (AUC, KS, calibración), conversión a **tabla de puntajes** y una **app en Streamlit** donde se ingresan los datos de un cliente y se obtiene su puntaje y su probabilidad de impago.
 
 Dataset: [Give Me Some Credit](https://www.kaggle.com/c/GiveMeSomeCredit) (Kaggle), 150.000 clientes, 6,7% de impago a 2 años.
